@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shivangi Singh | Data Science, Machine Learning and Big Data Portfolio</title>
+<meta name="description" content="Portfolio of Shivangi Singh, a B.Tech CSE student (Data Science minor) working on machine learning, data analytics and PySpark projects. Open to data and AI/ML internships.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shivangi Singh | Data Science, Machine Learning and Big Data">
+<meta property="og:description" content="Machine learning, analytics and PySpark projects by a B.Tech CSE student with a Data Science minor.">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Shivangi Singh Portfolio">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Shivangi Singh | Data Science, Machine Learning and Big Data">
+<meta name="twitter:description" content="Machine learning, analytics and PySpark projects by a B.Tech CSE student with a Data Science minor.">
+<meta name="theme-color" content="#B5122E">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Main"><div class="wrap">
+ <a class="logo" href="#top">Shivangi Singh</a>
+ <div class="links" id="links">
+  <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#github">GitHub</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+ </div>
+ <button class="icon" id="theme" aria-label="Switch to dark mode">◐</button>
+ <button class="icon" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="links">☰</button>
+</div></nav>
+
+<main id="main" class="wrap">
+<header class="hero" id="top">
+ <div>
+  <h1>Shivangi Singh</h1>
+  <p class="role">Data Science | Machine Learning | Big Data</p>
+  <p class="lead">I work on data analysis, machine learning, predictive modelling and distributed data processing with PySpark. B.Tech CSE student with a Data Science minor, looking for data and AI/ML internships.</p>
+  <div class="cta">
+   <a class="btn" href="#projects">View projects</a>
+   <a class="btn alt" href="assets/resume/Shivangi_Singh_Resume.pdf" download>Download resume</a>
+   <a class="btn alt" href="#contact">Get in touch</a>
+  </div>
+ </div>
+ <div class="lab">
+  <canvas id="cv" role="img" aria-label="Interactive k-means clustering demo. Click to add points."></canvas>
+  <div class="ctl"><label>Clusters (k) <input type="range" id="k" min="2" max="6" value="3"> <span id="kv">3</span></label><span>Click the plot to add points</span><button class="btn alt sm" id="reset">Reshuffle</button></div>
+ </div>
+</header>
+<div class="stats">
+ <div><strong>84.58%</strong><span>TB detection accuracy, up from 73.57%</span></div>
+ <div><strong>4,341</strong><span>Italian municipalities analysed</span></div>
+ <div><strong>25,000</strong><span>Hospital records processed in PySpark</span></div>
+ <div><strong>40+</strong><span>DAX measures in a Power BI dashboard</span></div>
+</div>
+
+<section id="about"><h2>About</h2>
+ <div class="aboutcard" id="about-grid">
+  <div class="atext">
+   <p class="apara">I study Computer Science at Lovely Professional University with a minor in Data Science. I like turning raw data into models, dashboards and pipelines that answer a real question.</p>
+   <p class="apara">My projects include a chest X-ray classifier with Grad-CAM, a waste prediction app, a PySpark model on 25,000 hospital records and a PostgreSQL finance tracker. I completed a learning internship with IBM SkillsBuild and Edunet Foundation, and I am looking for data science and ML internships.</p>
+  </div>
+  <div class="pic" id="pic" hidden></div>
+ </div>
+</section>
+
+<section id="skills"><h2>Technical skills</h2><div class="panel"><div class="chips" id="skchips" role="group" aria-label="Skill categories"></div><div class="skills" id="skgrid" aria-live="polite"></div></div>
+</section>
+
+<section id="projects"><h2>Projects</h2>
+ <div class="grid" id="pgrid">
+  <article class="card">
+   <div class="shot" data-src="assets/projects/tb-detection.jpg" data-need="Grad-CAM heatmap or the Gradio interface"></div>
+   <div class="cb"><h3>Tuberculosis Detection Using Deep Learning</h3>
+    <p>Classifies chest X-rays with ResNet50 transfer learning. Grad-CAM heatmaps show what drove each prediction. Includes Tkinter and Gradio apps.</p>
+    <div class="met"><div><b>84.58%</b><span>accuracy (was 73.57%)</span></div></div>
+    <div><span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">ResNet50</span><span class="tag">Grad-CAM</span><span class="tag">Gradio</span></div>
+    <div class="acts"><a class="btn sm" href="https://github.com/ShivangiSingh13/Tuberculosis-Detector" target="_blank" rel="noopener">View on GitHub</a></div></div>
+  </article>
+  <article class="card">
+   <div class="shot" data-src="assets/projects/waste-prediction.jpg" data-need="Streamlit dashboard or a model results chart"></div>
+   <div class="cb"><h3>Municipal Waste Prediction and Recycling Analysis</h3>
+    <p>Predicts waste per capita (Random Forest) and classifies recycling performance (Logistic Regression) for 4,341 Italian municipalities. Data in MongoDB, results in a Streamlit app.</p>
+    <div class="met"><div><b>0.6874</b><span>Random Forest R²</span></div><div><b>74.22%</b><span>Logistic Regression accuracy</span></div></div>
+    <div><span class="tag">Python</span><span class="tag">Scikit-learn</span><span class="tag">MongoDB</span><span class="tag">PyMongo</span><span class="tag">Streamlit</span></div>
+    <div class="acts"><a class="btn sm" href="https://municipal-waste-prediction.streamlit.app/" target="_blank" rel="noopener">Live demo</a><a class="btn alt sm" href="https://github.com/ShivangiSingh13/prediewaste" target="_blank" rel="noopener">GitHub</a></div></div>
+  </article>
+  <article class="card">
+   <div class="shot" data-src="assets/projects/hospital-readmission.jpg" data-need="ROC curve or a notebook output from the PySpark run"></div>
+   <div class="cb"><h3>Hospital Readmission Prediction Using PySpark</h3>
+    <p>Cleans, transforms and models 25,000 hospital records with PySpark to predict readmission using a Decision Tree.</p>
+    <div class="met"><div><b>61.84%</b><span>accuracy</span></div><div><b>0.6406</b><span>ROC-AUC</span></div></div>
+    <div><span class="tag">PySpark</span><span class="tag">Spark SQL</span><span class="tag">Decision Tree</span><span class="tag">Python</span></div>
+    <div class="acts"><span class="note">Repository not public yet</span></div></div>
+  </article>
+    <article class="card">
+   <div class="shot" data-src="assets/projects/sql-finance-tracker.jpg" data-need="The Streamlit overview page"></div>
+   <div class="cb"><h3>Personal Finance Tracker (PostgreSQL)</h3>
+    <p>Loads a year of generated bank statements into PostgreSQL, categorises them with a rules table and analyses spending with 21 SQL queries. Includes a Streamlit app.</p>
+    <div class="met"><div><b>21</b><span>SQL queries</span></div><div><b>814</b><span>transactions loaded</span></div></div>
+    <div><span class="tag">PostgreSQL</span><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Streamlit</span></div>
+    <div class="acts"><a class="btn sm" href="https://personal-finance-tracker-ap.streamlit.app/" target="_blank" rel="noopener">Live demo</a><a class="btn alt sm" href="https://github.com/ShivangiSingh13/finance-tracker" target="_blank" rel="noopener">GitHub</a></div></div>
+  </article>
+  <article class="card">
+   <div class="shot" data-src="assets/projects/school-dashboard.jpg" data-need="A page of the Power BI report (export as PNG)"></div>
+   <div class="cb"><h3>School Education Analytics Dashboard</h3>
+    <p>Power BI report on Jalandhar UDISE+ data: six CSV datasets, 40+ DAX measures and five sections covering overview, enrollment, teachers, infrastructure and governance.</p>
+    <div class="met"><div><b>40+</b><span>DAX measures</span></div><div><b>5</b><span>report sections</span></div></div>
+    <div><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Excel</span></div>
+    <div class="acts"><a class="btn sm" href="https://app.powerbi.com/view?r=eyJrIjoiOWM5YWJmYzItNzNmNS00YzgxLWJlNjctOTFiYWQ5NDE2Y2I3IiwidCI6ImUxNGU3M2ViLTUyNTEtNDM4OC04ZDY3LThmOWYyZTJkNWE0NiIsImMiOjEwfQ%3D%3D" target="_blank" rel="noopener">Live demo</a><a class="btn alt sm" href="https://github.com/ShivangiSingh13/School-Education-Analysis-PowerBI" target="_blank" rel="noopener">GitHub</a></div></div>
+  </article>
+  <article class="card">
+   <div class="shot" data-src="assets/projects/doc-summarizer.jpg" data-need="The Streamlit app showing a summary and an answer"></div>
+   <div class="cb"><h3>AI-Powered Document Summarizer and Q&amp;A Tool</h3>
+    <p>Streamlit app to upload PDF or DOCX files, summarize them, ask questions and export the summaries to PDF.</p>
+    <div><span class="tag">Python</span><span class="tag">Streamlit</span></div>
+    <div class="acts"><a class="btn sm" href="https://github.com/ShivangiSingh13/AI-Powered-Document-Summarizer-and-Q-A-Tool" target="_blank" rel="noopener">View on GitHub</a></div></div>
+  </article>
+ </div>
+
+</section>
+
+<section id="github"><h2>GitHub</h2>
+ <div class="ghstat">
+  <div><strong id="ghn-repos">–</strong><span>Public repositories</span></div>
+  <div><strong id="ghn-fol">–</strong><span>Followers</span></div>
+  <div><strong id="ghn-stars">–</strong><span>Stars received</span></div>
+  <div><strong id="ghn-total">–</strong><span>Total contributions</span></div>
+  <div><strong id="ghn-cur">–</strong><span>Current streak (days)</span></div>
+  <div><strong id="ghn-long">–</strong><span>Longest streak (days)</span><em id="ghn-longd"></em></div>
+ </div>
+ <div id="ghlang" hidden><h3 class="ghh">Most used languages</h3><div class="langbar" id="langbar" role="img" aria-label="Share of code by language"></div><ul class="langkey" id="langkey"></ul><p class="note" id="langnote"></p></div>
+ <div id="ghsnake" hidden><h3 class="ghh">Contributions</h3><div class="snakewrap"><canvas id="snk" role="img" aria-label="Contribution graph for the last year with a snake moving across it"></canvas></div><p class="note" id="snknote"></p></div>
+  <p><a class="btn" href="https://github.com/ShivangiSingh13" target="_blank" rel="noopener">Open GitHub profile</a></p>
+</section>
+
+<section id="experience"><h2>Experience</h2>
+ <div class="panel"><div class="tl">
+  <article><h3>AI/ML and Cloud Computing Intern</h3><p class="org">IBM SkillsBuild with Edunet Foundation</p><time>Jun 2025 to Jul 2025 · Learning internship</time>
+   <ul><li>Developed an Employee Salary Management System using machine learning for salary prediction and analysis.</li><li>Built PlagDec, a plagiarism detection system using IBM watsonx and Granite LLM, applying NLP and semantic similarity.</li></ul></article>
+  <article><h3>Tech Contributor</h3><p class="org">GirlScript Summer of Code 2025</p><time>Aug 2025 to Oct 2025</time>
+   <ul><li>Selected as a Tech Contributor, working on features and issues with Git and GitHub.</li></ul></article>
+ </div></div>
+ <div class="panel gap"><h3 class="ghh">Coding</h3>
+ <p class="note" style="margin:0 0 4px">250+ problems solved</p>
+ <div class="profs">
+  <a class="prof" href="https://leetcode.com/u/shivangi1315/" target="_blank" rel="noopener"><b>LeetCode</b><span>130 solved: 90 easy, 34 medium, 6 hard</span></a>
+  <a class="prof" href="https://www.hackerrank.com/profile/2005shivangisin1" target="_blank" rel="noopener"><b>HackerRank</b><span>5-star in Python and Java, SQL badge</span></a>
+  <a class="prof" href="https://www.geeksforgeeks.org/profile/2005shivac362" target="_blank" rel="noopener"><b>GeeksforGeeks</b><span>63 solved, longest streak 19 days</span></a>
+  <a class="prof" href="https://www.codechef.com/users/shivangi1315" target="_blank" rel="noopener"><b>CodeChef</b><span>Contest practice</span></a>
+ </div></div>
+</section>
+
+<section id="education"><h2>Education</h2>
+ <div class="panel"><div class="cols">
+  <div><div class="row"><b>B.Tech, Computer Science and Engineering</b><small>Data Science minor. Lovely Professional University, Phagwara, Punjab. Aug 2023 to present. CGPA: 7.75</small></div></div>
+  <div><div class="row"><b>Intermediate (PCM), 83.8%</b><small>Kendriya Vidyalaya No. 2 Delhi Cantt, 2022 to 2023</small></div><div class="row"><b>Matriculation, 98%</b><small>Kendriya Vidyalaya No. 2 Tezpur, 2020 to 2021</small></div></div>
+ </div></div>
+</section>
+
+<section id="certifications"><h2>Certifications</h2>
+ <div class="certs">
+  <div class="cert"><span class="issuer">Oracle</span><h3>Oracle Data Platform 2025 Certified Foundations Associate</h3><p class="cdate">Jun 2026</p><a class="btn alt sm" href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=50B39F26D30C2CA60D92E514D38272E8C20AF1935C715AEBD2C14C4B704530D5" target="_blank" rel="noopener">View certificate</a></div>
+  <div class="cert"><span class="issuer">Oracle</span><h3>Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate</h3><p class="cdate">Jun 2026</p><a class="btn alt sm" href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=F90604E0B376C23BBC9FB9475573B4A275E50BA1E0A90FA761D49E7DA712705C" target="_blank" rel="noopener">View certificate</a></div>
+  <div class="cert"><span class="issuer">IBM</span><h3>Artificial Intelligence Fundamentals</h3><a class="btn alt sm" href="https://www.credly.com/badges/7653a663-04e7-43fd-bc58-bb0687572214/linked_in_profile" target="_blank" rel="noopener">View certificate</a></div>
+  <div class="cert"><span class="issuer">Tata Group</span><h3>GenAI-Powered Data Analytics Job Simulation</h3><p class="cdate">Jul 2025</p><a class="btn alt sm" href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/ifobHAoMjQs9s6bKS/gMTdCXwDdLYoXZ3wG_ifobHAoMjQs9s6bKS_HB78aYebWXeR3ptwH_1750175796623_completion_certificate.pdf" target="_blank" rel="noopener">View certificate</a></div>
+  <div class="cert"><span class="issuer">Deloitte Australia</span><h3>Data Analytics Job Simulation</h3><p class="cdate">Jun 2025</p><a class="btn alt sm" href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_HB78aYebWXeR3ptwH_1751003834222_completion_certificate.pdf" target="_blank" rel="noopener">View certificate</a></div>
+  <div class="cert"><span class="issuer">Infosys Springboard</span><h3>Prompt Engineering &amp; Generative AI</h3><a class="btn alt sm" href="https://portfolio-sooty-psi-28.vercel.app/certificates/prompt-engineering-infosys.png" target="_blank" rel="noopener">View certificate</a></div>
+ </div>
+</section>
+
+<section id="contact"><h2>Contact</h2><p class="sub">Open to data science and ML internships.</p>
+ <div class="contact">
+  <div class="cform">
+   <div class="two"><div><label for="fn">First name</label><input id="fn" placeholder="First name" autocomplete="given-name"></div><div><label for="ln">Last name</label><input id="ln" placeholder="Last name" autocomplete="family-name"></div></div>
+   <label for="ce">Email <span aria-hidden="true">*</span></label><input id="ce" type="email" placeholder="Email address" autocomplete="email" required>
+   <label for="cs">Subject</label><input id="cs" placeholder="Subject">
+   <label for="cm">Your message <span aria-hidden="true">*</span></label><textarea id="cm" rows="5" placeholder="Your message" required></textarea>
+   <button class="btn" id="send" type="button">Send message</button>
+   <p id="cstat" class="note" role="status" hidden></p>
+  </div>
+  <div class="cinfo">
+   <div class="ci"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><h3>Email</h3><a href="mailto:2005shivangisingh@gmail.com">2005shivangisingh@gmail.com</a></div>
+   <div class="ci"><span class="ico" aria-hidden="true">in</span><h3>LinkedIn</h3><a href="https://www.linkedin.com/in/shivangi131/" target="_blank" rel="noopener">shivangi131</a></div>
+   <div class="ci"><span class="ico" aria-hidden="true">GH</span><h3>GitHub</h3><a href="https://github.com/ShivangiSingh13" target="_blank" rel="noopener">ShivangiSingh13</a></div>
+   <div class="ci"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 13h6M9 17h6"/></svg></span><h3>Resume</h3><a href="assets/resume/Shivangi_Singh_Resume.pdf" download>Download PDF</a></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap">© <span id="yr"></span> Shivangi Singh</div></footer>
+<dialog id="zdlg" aria-label="Screenshot"><button class="btn alt sm zx" id="zx" type="button">Close</button><img id="zimg" alt=""></dialog>
+<script src="js/main.js"></script>
+</body>
+</html>
