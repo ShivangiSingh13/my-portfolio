@@ -1,0 +1,57 @@
+{
+  "generated_at": "2026-12-06T11:16:31+00:00",
+  "public_repos": 45,
+  "followers": 2,
+  "stars": 14,
+  "languages": {
+    "Python": 117323,
+    "Jupyter Notebook": 447552,
+    "JavaScript": 18335,
+    "CSS": 12192,
+    "HTML": 7151,
+    "Batchfile": 1218,
+    "Shell": 890
+  },
+  "repos": [
+    {
+      "name": "Tuberculosis-Detector",
+      "html_url": "https://github.com/ShivangiSingh13/Tuberculosis-Detector",
+      "description": null,
+      "language": "Python",
+      "stars": 0,
+      "pushed_at": "2026-03-15T11:46:24Z"
+    },
+    {
+      "name": "AI-Powered-Document-Summarizer-and-Q-A-Tool",
+      "html_url": "https://github.com/ShivangiSingh13/AI-Powered-Document-Summarizer-and-Q-A-Tool",
+      "description": "NLP app that summarizes long documents and answers questions about them using Hugging Face transformer models, with a Streamlit interface.",
+      "language": "Python",
+      "stars": 0,
+      "pushed_at": "2026-10-03T14:29:45Z"
+    },
+    {
+      "name": "School-Education-Analysis-PowerBI",
+      "html_url": "https://github.com/ShivangiSingh13/School-Education-Analysis-PowerBI",
+      "description": "Interactive Power BI dashboard analyzing UDISE+ school data for Jalandhar district, with KPIs, DAX measures and Power Query transformations.",
+      "language": null,
+      "stars": 0,
+      "pushed_at": "2026-10-03T14:31:56Z"
+    },
+    {
+      "name": "Comparing-loss-functions-using-Robust-Supervised-Learning",
+      "html_url": "https://github.com/ShivangiSingh13/Comparing-loss-functions-using-Robust-Supervised-Learning",
+      "description": null,
+      "language": "Jupyter Notebook",
+      "stars": 6,
+      "pushed_at": "2025-04-17T11:03:37Z"
+    },
+    {
+      "name": "finance-tracker",
+      "html_url": "https://github.com/ShivangiSingh13/finance-tracker",
+      "description": null,
+      "language": "Python",
+      "stars": 0,
+      "pushed_at": "2026-12-04T14:49:00Z"
+    }
+  ]
+}
