@@ -1,39 +1,92 @@
-# Shivangi Singh portfolio
+# ✦ Shivangi Singh | Portfolio
 
-Static site, no build step. Open `index.html` in a browser to run it.
+Personal portfolio of **Shivangi Singh**, a B.Tech CSE student (Data Science minor) at Lovely Professional University, focused on data analytics, machine learning and big data.
 
-## Add project screenshots
-Drop PNG files into `assets/projects/` with these exact names. Cards show a placeholder until the file exists.
-- tb-detection.jpg (added) (Grad-CAM heatmap or Gradio interface)
-- waste-prediction.jpg (added) (Streamlit dashboard or results chart)
-- hospital-readmission.jpg (added) (ROC curve or PySpark notebook output)
-- school-dashboard.jpg (added) (a Power BI report page)
-- sql-finance-tracker.jpg (added)
-- doc-summarizer.jpg (added) (the Streamlit app with a summary and an answer)
+🔗 **Live site:** [my-portfolio-five-wine-81.vercel.app](https://my-portfolio-five-wine-81.vercel.app/)
 
-## Deploy
-Upload the folder to GitHub Pages, Netlify or Vercel. Add a canonical URL and an og:image only after you know the live address.
+> Turning Data into Insights, Ideas into Impact ✨
 
-## Resume
-`assets/resume/Shivangi_Singh_Resume.pdf` is your uploaded resume, unmodified. Replace the file (same name) to update both download buttons.
+---
 
-## Profile picture
-`assets/profile.webp` is a transparent cutout of your portrait. To change it, replace that file (square-ish, transparent background). If the file is missing, the About section simply shows text only.
+## 📌 About
 
-## Share preview (Open Graph image)
-`assets/og-image.png` (1200x630) is ready. Link previews need an absolute URL, so add these two lines inside `<head>` of `index.html` once you know your live address (replace the example):
+This site showcases my projects, experience, skills and certifications. I'm currently looking for **data science and AI/ML internships**.
+
+## ✨ Features
+
+- Terminal-style intro animation (with a skip option)
+- Interactive clustering plot in the hero section: click to add points, change *k*, reshuffle
+- Scroll-based "From raw data to insight" journey with real project numbers
+- Interactive skill constellation linking skills to projects
+- Project cards with live demos and GitHub links
+- Live GitHub stats section
+- Experience, education, coding profiles and certifications
+- Contact form and downloadable resume
+- Responsive layout with theme toggle
+
+## 🚀 Featured Projects
+
+| Project | Highlights | Links |
+|---|---|---|
+| **Tuberculosis Detection (Deep Learning)** | ResNet50 transfer learning, Grad-CAM heatmaps, **84.58%** accuracy (up from 73.57%) | [Code](https://github.com/ShivangiSingh13/Tuberculosis-Detector) |
+| **Municipal Waste Prediction & Recycling Analysis** | 4,341 Italian municipalities, Random Forest R² 0.6874, Logistic Regression 74.22% | [Demo](https://municipal-waste-prediction.streamlit.app/) · [Code](https://github.com/ShivangiSingh13/prediewaste) |
+| **Hospital Readmission Prediction (PySpark)** | 25,000 records, Decision Tree, 61.84% accuracy, ROC-AUC 0.6406 | Repository not public yet |
+| **Personal Finance Tracker (PostgreSQL)** | 814 transactions, 21 SQL queries, Streamlit app | [Demo](https://personal-finance-tracker-ap.streamlit.app/) · [Code](https://github.com/ShivangiSingh13/finance-tracker) |
+| **School Education Analytics Dashboard** | Power BI, 40+ DAX measures, 5 report sections on Jalandhar UDISE+ data | [Demo](https://app.powerbi.com/view?r=eyJrIjoiOWM5YWJmYzItNzNmNS00YzgxLWJlNjctOTFiYWQ5NDE2Y2I3IiwidCI6ImUxNGU3M2ViLTUyNTEtNDM4OC04ZDY3LThmOWYyZTJkNWE0NiIsImMiOjEwfQ%3D%3D) · [Code](https://github.com/ShivangiSingh13/School-Education-Analysis-PowerBI) |
+
+## 💼 Experience
+
+- **AI/ML and Cloud Computing Intern**, IBM SkillsBuild with Edunet Foundation (Jun 2025 to Jul 2025)
+  - Built an Employee Salary Management System using machine learning
+  - Built *PlagDec*, a plagiarism detection system using IBM watsonx and Granite LLM
+- **Tech Contributor**, GirlScript Summer of Code 2025 (Aug 2025 to Oct 2025)
+
+## 🎓 Education
+
+- **B.Tech, Computer Science and Engineering** (Data Science minor), Lovely Professional University, 2023 to present, CGPA 7.75
+
+## 🏅 Certifications
+
+- Oracle Data Platform 2025 Certified Foundations Associate
+- Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate
+- IBM: Artificial Intelligence Fundamentals
+- Tata Group: GenAI-Powered Data Analytics Job Simulation
+- Deloitte Australia: Data Analytics Job Simulation
+- Infosys Springboard: Prompt Engineering & Generative AI
+
+## 🛠️ Tech Stack
+
+**Portfolio:** HTML, CSS, JavaScript, deployed on [Vercel](https://vercel.com/)
+<!-- Update this line if you used a framework such as React, Next.js or Tailwind -->
+
+**Skills showcased:** Python, TensorFlow, Scikit-learn, PySpark, Spark SQL, SQL (PostgreSQL), MongoDB, Streamlit, Gradio, Power BI, DAX, Excel, Git and GitHub
+
+## 💻 Run Locally
+
+```bash
+# Clone the repository
+git clone https://github.com/ShivangiSingh13/<your-repo-name>.git
+cd <your-repo-name>
+
+# Option 1: open index.html directly in your browser
+
+# Option 2: serve with a local server
+npx serve .
+# or
+python -m http.server 8000
 ```
-<meta property="og:image" content="https://YOUR-SITE/assets/og-image.png">
-<meta property="og:url" content="https://YOUR-SITE/">
-```
-and change `twitter:card` to `summary_large_image`.
 
-## GitHub section: keeping the numbers live
-Visitors' browsers can only make 60 GitHub requests per hour per network, which breaks the live numbers on shared Wi-Fi. To avoid that, the page first reads `data/github.json`, which a GitHub Action rewrites every day (`.github/workflows/update-github-data.yml`, using `scripts/update_github_data.py`).
+## 📬 Contact
 
-Setup, once, in the GitHub repository that hosts this portfolio:
-1. Push this whole folder, including the `.github` and `scripts` folders.
-2. Repository Settings, Actions, General, Workflow permissions: choose "Read and write permissions".
-3. Open the Actions tab, pick "Update GitHub data", press "Run workflow". It creates `data/github.json`, and then refreshes it daily.
+- 📧 Email: [2005shivangisingh@gmail.com](mailto:2005shivangisingh@gmail.com)
+- 💼 LinkedIn: [shivangi131](https://www.linkedin.com/in/shivangi131/)
+- 🐙 GitHub: [ShivangiSingh13](https://github.com/ShivangiSingh13)
+- 📄 [Download Resume](https://my-portfolio-five-wine-81.vercel.app/assets/resume/Shivangi_Singh_Resume.pdf)
 
-Until that file exists, the page falls back to calling GitHub directly. To change the featured repositories, edit the `FEATURED` list in the script and the `FEAT` list in `js/main.js`.
+## 📊 Coding Profiles
+
+[LeetCode](https://leetcode.com/u/shivangi1315/) · [HackerRank](https://www.hackerrank.com/profile/2005shivangisin1) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/2005shivac362) · [CodeChef](https://www.codechef.com/users/shivangi1315)
+
+---
+
+© Shivangi Singh
