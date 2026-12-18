@@ -698,10 +698,10 @@ menu.onclick=()=>setMenu(!links.classList.contains("open"));
 links.onclick=e=>{if(e.target.closest("a"))setMenu(false)};
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&links.classList.contains("open")){setMenu(false);menu.focus()}});
 /* contact: mailto only */
-$("send").onclick=()=>{const n=($("fn").value+" "+$("ln").value).trim(),e=$("ce").value.trim(),m=$("cm").value.trim(),sj=$("cs").value.trim();
- if(!/\S+@\S+\.\S+/.test(e)||!m){$("cstat").textContent="Please add a valid email and a message.";$("cstat").hidden=false;return}
+$("send").onclick=()=>{const n=$("cn").value.trim(),e=$("ce").value.trim(),sj=$("cs").value,m=$("cm").value.trim();
+ if(!n||!/\S+@\S+\.\S+/.test(e)||!sj||!m){$("cstat").textContent="Please fill in every field with a valid email.";$("cstat").hidden=false;return}
  $("cstat").hidden=true;
- location.href=`mailto:2005shivangisingh@gmail.com?subject=${encodeURIComponent(sj||"Portfolio message"+(n?" from "+n:""))}&body=${encodeURIComponent(m+"\n\n"+(n?n+" ":"")+"("+e+")")}`};
+ location.href=`mailto:2005shivangisingh@gmail.com?subject=${encodeURIComponent(sj+" - "+n)}&body=${encodeURIComponent(m+"\n\n"+n+" ("+e+")")}`};
 /* theme */
 let mode="dark";
 if(mode==="dark")$("theme").setAttribute("aria-label","Switch to light mode");
