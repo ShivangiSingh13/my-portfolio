@@ -673,6 +673,17 @@ nav.scrolled .wrap{height:56px}nav.scrolled .links{top:56px}
 @media(max-width:640px){.cxp #pgrid{grid-template-columns:1fr}}
 </style>
 
+<style>
+.ctop,.c3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.c3{margin-bottom:0}
+.ctop div{text-align:center;padding:14px 6px;border-radius:14px;background:color-mix(in srgb,var(--acc) 12%,transparent)}
+.ctop strong{display:block;font:800 24px "Bricolage Grotesque",sans-serif;color:var(--acc)}
+.cxp .pf strong{font:800 30px "Bricolage Grotesque",sans-serif;color:var(--acc)}
+.cxp .prof .lch{display:flex;justify-content:space-between;gap:10px}
+.cxp .prof .lcr{display:flex;justify-content:space-between;font-size:15px;color:var(--ink)}
+.lcr em{font-style:normal;font-weight:500}
+@media(max-width:640px){.c3{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div id="term" role="dialog" aria-label="Intro"><div class="win"><div class="bar"><i></i><i></i><i></i><span>shivangi@portfolio: ~</span></div><div class="body" id="tb"></div></div><button class="skip2" id="tskip" type="button">Skip intro ⏎</button></div>
@@ -820,13 +831,17 @@ nav.scrolled .wrap{height:56px}nav.scrolled .links{top:56px}
   <article><h3>Tech Contributor</h3><p class="org">GirlScript Summer of Code 2025</p><time>Aug 2025 to Oct 2025</time>
    <ul><li>Selected as a Tech Contributor, working on features and issues with Git and GitHub.</li></ul></article>
  </div></div>
- <div class="panel gap"><h3 class="ghh">Coding</h3>
- <p class="note" style="margin:0 0 4px">250+ problems solved</p>
- <div class="profs">
-  <a class="prof" href="https://leetcode.com/u/shivangi1315/" target="_blank" rel="noopener"><b>LeetCode</b><span>130 solved: 90 easy, 34 medium, 6 hard</span></a>
-  <a class="prof" href="https://www.hackerrank.com/profile/2005shivangisin1" target="_blank" rel="noopener"><b>HackerRank</b><span>5-star in Python and Java, SQL badge</span></a>
-  <a class="prof" href="https://www.geeksforgeeks.org/profile/2005shivac362" target="_blank" rel="noopener"><b>GeeksforGeeks</b><span>63 solved, longest streak 19 days</span></a>
-  <a class="prof" href="https://www.codechef.com/users/shivangi1315" target="_blank" rel="noopener"><b>CodeChef</b><span>Contest practice</span></a>
+ <div class="panel gap code"><h3 class="ghh">Coding &amp; Problem Solving</h3>
+ <p class="note">4 platforms · DSA · SQL · Competitive programming</p>
+ <div class="ctop"><div><strong>4</strong>Platforms</div><div><strong>5★</strong>Python</div><div><strong>5★</strong>Java</div></div>
+ <a class="prof pf lc" href="https://leetcode.com/u/shivangi1315/" target="_blank" rel="noopener"><span class="lch"><b>LeetCode</b><span>View profile ↗</span></span>
+  <strong id="lc-total">236</strong><span>Problems solved, global rank <span id="lc-rank">7,77,651</span></span>
+  <span class="lcr">Easy<em id="lc-easy">157</em></span><span class="lcr">Medium<em id="lc-med">68</em></span><span class="lcr">Hard<em id="lc-hard">11</em></span>
+  <span id="lc-note" aria-live="polite">Figures as of 2 Jan 2027</span></a>
+ <div class="c3">
+  <a class="prof pf" href="https://www.hackerrank.com/profile/2005shivangisin1" target="_blank" rel="noopener"><b>HackerRank</b><strong>5★</strong><span>Python &amp; Java</span><span>4★ SQL</span><span>Certified: Problem Solving (Intermediate), Python, SQL</span></a>
+  <a class="prof pf" href="https://www.geeksforgeeks.org/profile/2005shivac362" target="_blank" rel="noopener"><b>GeeksforGeeks</b><strong>63</strong><span>Problems solved</span><span>19-day streak</span></a>
+  <a class="prof pf" href="https://www.codechef.com/users/shivangi1315" target="_blank" rel="noopener"><b>CodeChef</b><strong>226</strong><span>Problems solved</span></a>
  </div></div>
 </div></section>
 
@@ -1193,6 +1208,33 @@ document.querySelectorAll("#process,#contact").forEach(s=>{const els=[...s.query
  els.forEach((e,i)=>e.style.setProperty("--d",Math.min(i,6)*110+"ms"));
  const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}}),{threshold:.15});
  els.forEach(e=>io.observe(e))})})();
+</script>
+<script>
+/* Live LeetCode stats: refreshed on load, every 10 minutes and when the tab is reopened */
+(()=>{const U="shivangi1315",KEY="lc:"+U,EVERY=6e5,
+ APIS=["https://leetcode-api-faisalshohag.vercel.app/","https://leetcode-stats.tashif.codes/"],
+ $=id=>document.getElementById(id);
+ let last=0,busy=false;
+ const ok=d=>d&&["totalSolved","easySolved","mediumSolved","hardSolved"].every(k=>Number.isFinite(d[k]))&&d.totalSolved>0;
+ const show=(d,t,live)=>{
+  $("lc-total").textContent=d.totalSolved;$("lc-easy").textContent=d.easySolved;$("lc-med").textContent=d.mediumSolved;$("lc-hard").textContent=d.hardSolved;
+  $("lc-rank").textContent=d.ranking?d.ranking.toLocaleString("en-IN"):"–";
+  
+  $("lc-note").textContent=(live?"Updated ":"Saved result from ")+new Date(t).toLocaleString("en-IN",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
+ };
+ try{const c=JSON.parse(localStorage.getItem(KEY));if(c&&ok(c.d))show(c.d,c.t,false)}catch(_){}
+ const load=async()=>{
+  if(busy||document.hidden||Date.now()-last<6e4)return;busy=true;last=Date.now();
+  for(const api of APIS){
+   try{const c=new AbortController(),timer=setTimeout(()=>c.abort(),8000);
+    const r=await fetch(api+U,{signal:c.signal,cache:"no-store"});const d=await r.json();clearTimeout(timer);
+    if(!r.ok||!ok(d))continue;
+    show(d,Date.now(),true);try{localStorage.setItem(KEY,JSON.stringify({t:Date.now(),d}))}catch(_){}
+    break}catch(_){}
+  }
+  busy=false};
+ load();setInterval(load,EVERY);document.addEventListener("visibilitychange",load);
+})();
 </script>
 </body>
 </html>
